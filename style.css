@@ -39,6 +39,7 @@ span, a, strong, em {
   font-weight: normal;
   padding: 2px 4px;
   background-color: transparent;
+  font-weight: 500;
 }
 a {
   text-decoration: none;
