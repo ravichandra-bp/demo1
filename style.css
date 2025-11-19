@@ -19,3 +19,11 @@ a:visited {
 a:hover {
   color: red;
 }
+/* Basic styling for block elements like div, h1, p, etc. */
+div, h1, p, section, article, footer {
+  margin: 10px 0;
+  padding: 15px;
+  border: 1px solid #ccc;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
