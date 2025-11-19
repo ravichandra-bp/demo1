@@ -26,6 +26,19 @@ div, h1, p, section, article, footer {
   background-color: #f4f4f4;
   font-family: Arial, sans-serif;
 }
+/* Block elements and layout */
+header, footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
 =======
 selector {
   property: value;
