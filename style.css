@@ -32,3 +32,17 @@ selector {
   property2: value2;
 }
 >>>>>>> new
+/* Styling inline elements like span, a, strong, em */
+span, a, strong, em {
+  color: #333;
+  font-weight: normal;
+  padding: 2px 4px;
+  background-color: transparent;
+}
+a {
+  text-decoration: none;
+  color: blue;
+}
+a:hover {
+  color: red;
+}
