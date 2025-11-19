@@ -13,12 +13,11 @@ p {
 a:link {
   color: blue;
 }
-a:visited {
-  color: purple;
-}
+
 a:hover {
   color: red;
 }
+<<<<<<< HEAD
 /* Basic styling for block elements like div, h1, p, etc. */
 div, h1, p, section, article, footer {
   margin: 10px 0;
@@ -27,3 +26,9 @@ div, h1, p, section, article, footer {
   background-color: #f4f4f4;
   font-family: Arial, sans-serif;
 }
+=======
+selector {
+  property: value;
+  property2: value2;
+}
+>>>>>>> new
