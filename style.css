@@ -8,6 +8,7 @@ h1 {
 p {
   font-family: Verdana;
   font-size: 20px;
+  border: 0cm;
 }
 a:link {
   color: blue;
